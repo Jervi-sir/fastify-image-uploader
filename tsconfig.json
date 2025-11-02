@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "esModuleInterop": true,
+    "moduleResolution": "Node",
+    "strict": true,
+    "skipLibCheck": true,
+        "outDir": "dist",
+    "resolveJsonModule": true
+
+  },
+  "include": ["index.ts"]
+}

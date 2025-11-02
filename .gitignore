@@ -1,0 +1,8 @@
+# .repomixignore
+
+# build artifacts
+dist/
+build/
+
+# dependencies
+node_modules/
